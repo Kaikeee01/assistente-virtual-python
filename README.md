@@ -52,6 +52,17 @@ Não é necessário instalar bibliotecas externas.
 
 ## 📈 Evolução do projeto
 
+
+## 📸 Demonstração do projeto
+
+### Interface inicial e linguagens disponíveis
+
+![Interface inicial](demonstracao-inicio.png)
+
+### Consultas e resumo da conversa
+
+![Consultas e histórico](demonstracao-consultas.png)
+
 ### Versão 1.3
 
 - Validação das informações do usuário.
